@@ -2,11 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=100&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Mohammed%20Rafi&fontSize=32&fontColor=e6edf3&color=0:0d1117,100:21262d"/>
 
-<h3>Full Stack Engineer • AI Enthusiast • System Design • Cloud Native Applications</h3>
+<h3>AI-Native Software Engineer • .NET & Angular • System Design • Cloud Native Applications</h3>
 
-<p>Building scalable enterprise software using<br><strong>.NET • Node.js • Java • Angular • React • AI</strong></p>
+<p>Building scalable enterprise software with AI-native engineering workflows<br><strong>Generative AI • .NET • Angular • React • Node.js • Java</strong></p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mhdd24.uk-21262d?style=for-the-badge&logo=google-chrome&logoColor=58a6ff)](https://mhdd24.uk/)
+[![CV](https://img.shields.io/badge/CV-Download-21262d?style=for-the-badge&logo=readthedocs&logoColor=58a6ff)](https://mhdd24.uk/Mohammed_Rafi_AI_Native_Software_Engineer_CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Rafi-21262d?style=for-the-badge&logo=linkedin&logoColor=58a6ff)](https://linkedin.com/in/mhdd24)
 [![Medium](https://img.shields.io/badge/Medium-@mhdd_24-21262d?style=for-the-badge&logo=medium&logoColor=58a6ff)](https://medium.com/@mhdd_24)
 [![Email](https://img.shields.io/badge/Email-Contact-21262d?style=for-the-badge&logo=gmail&logoColor=58a6ff)](mailto:mhdd24.rafi@gmail.com)
@@ -19,9 +20,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Engineer** with **4+ years** of experience building enterprise-grade software used by millions of users.
+I'm an **AI-Native Software Engineer** with **4+ years** of experience building enterprise-grade software used by millions of users.
 
-Currently working at **Revenue Technology Services (RTS)** developing modern Airline Cargo Management Systems.
+I apply **Generative AI** and structured prompting across the SDLC, from requirement analysis, UI/UX design and technical specifications to code generation, debugging and validation, while keeping engineering ownership of architecture, code review and quality.
+
+Currently working at **Revenue Technology Services (RTS)** developing modern Airline Cargo Management Systems using AI-native engineering workflows.
 
 Previously worked at **Bajaj Finserv**, where I contributed to:
 
@@ -37,13 +40,14 @@ I enjoy designing scalable software, cloud-native applications, AI-powered solut
 
 ## 🚀 Current Focus
 
+- 🤖 AI-Native Engineering & AI-Assisted SDLC
+- 🧠 Prompt Engineering & Context-Aware Prompting
+- ⚙ Intelligent Automation
 - ✈ Airline Cargo Management Systems
-- 🤖 AI Powered Applications
 - ⚡ Angular Standalone Components
 - 🏗 Enterprise Component Libraries
 - ☁ Cloud Native Architecture
 - 📦 Microservices
-- 🧠 Prompt Engineering
 - 📈 System Design
 
 ---
@@ -75,6 +79,12 @@ Working on products including
 - Velocity
 - AcceleRate
 - Foresight
+
+AI-native practices
+
+- Requirement analysis & technical specs with Generative AI
+- AI-assisted UI/UX, coding, refactoring & debugging
+- Functional verification & code review of AI-assisted output
 
 #### Bajaj Finserv
 
@@ -118,7 +128,9 @@ Applications served
 
 #### JETZ Global Logistics
 
-Software Engineer
+##### Software Engineer
+
+##### Trainer Engineer
 
 Worked on
 
@@ -164,9 +176,17 @@ Microservices
 
 #### AI & ML
 
+- Generative AI
+
 - Prompt Engineering
 
-- GPT
+- Context-Aware Prompting
+
+- AI-Assisted SDLC
+
+- Claude
+
+- ChatGPT
 
 - OpenAI
 
@@ -355,7 +375,7 @@ Read more on
 
 ## 💡 Quote
 
-> "Building software that scales—from enterprise systems to AI-powered applications."
+> "AI-native engineering: AI-assisted delivery, human ownership, software that scales."
 
 ---
 
