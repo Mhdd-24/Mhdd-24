@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AI-Native Software Engineer** with **4+ years** of experience building enterprise-grade software used by millions of users.
+I'm an **AI-Native Software Engineer** with **5+ years** of experience building enterprise-grade software used by millions of users.
 
 I apply **Generative AI** and structured prompting across the SDLC, from requirement analysis, UI/UX design and technical specifications to code generation, debugging and validation, while keeping engineering ownership of architecture, code review and quality.
 
