@@ -321,18 +321,6 @@ Published research focusing on identifying fake online reviews using deep learni
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mhdd-24&show_icons=true&theme=transparent&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&ring=58a6ff"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhdd-24&layout=compact&theme=transparent&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3"/>
-
-</div>
-
----
-
 ## 🔥 GitHub Streak
 
 <div align="center">
